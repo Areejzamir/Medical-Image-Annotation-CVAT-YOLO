@@ -24,8 +24,15 @@ Organized training and validation datasets.
 Developed Python scripts to visualize bounding boxes.
 Prepared the dataset for YOLOv8 object detection training.
 
+Dataset
 
-Dataset Structure:
+This project uses pediatric chest X-ray images from a publicly available dataset.
+
+To reproduce this project:
+
+1. Download the dataset from Kaggle.
+2. Create the following structure:
+
 dataset/
     images/
         train/
